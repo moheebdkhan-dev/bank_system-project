@@ -1,0 +1,8 @@
+﻿  bank_project_extension2.cpp
+C:\moheeb\zero_to_hero_series\course8\bank_project_extension2\bank_system-project\bank_project_extension2\myStringLib.h(24,13): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_project_extension2.cpp')
+  
+C:\moheeb\zero_to_hero_series\course8\bank_project_extension2\bank_system-project\bank_project_extension2\myStringLib.h(31,18): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'bank_project_extension2.cpp')
+  
+  bank_project_extension2.vcxproj -> C:\moheeb\zero_to_hero_series\course8\bank_project_extension2\bank_system-project\x64\Debug\bank_project_extension2.exe
